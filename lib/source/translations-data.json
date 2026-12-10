@@ -1356,8 +1356,8 @@
       },
       "cs": {
         "translation": "Antivirus",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:58:12-05:00"
       },
       "da": {
         "translation": "Antivirus",
@@ -1400,7 +1400,7 @@
         "approved_at": "2026-06-02T03:21:04-04:00"
       },
       "ko": {
-        "translation": "안티 바이러스",
+        "translation": "안티바이러스",
         "is_approved": false,
         "approved_at": null
       },
@@ -13399,7 +13399,7 @@
         "approved_at": "2026-06-03T09:15:16-04:00"
       },
       "ko": {
-        "translation": "새 목욕",
+        "translation": "새 욕조",
         "is_approved": false,
         "approved_at": null
       },
@@ -13614,9 +13614,9 @@
         "approved_at": null
       },
       "cs": {
-        "translation": "Ptačí Budka",
-        "is_approved": false,
-        "approved_at": null
+        "translation": "Ptačí budka",
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:54:32-05:00"
       },
       "da": {
         "translation": "Fuglehus",
@@ -19387,9 +19387,9 @@
         "approved_at": "2020-03-30T11:50:17-04:00"
       },
       "zh_cn": {
-        "translation": "脑",
+        "translation": "脑子",
         "is_approved": true,
-        "approved_at": "2018-02-13T03:12:15-05:00"
+        "approved_at": "2026-10-19T12:41:47-04:00"
       },
       "zh_tw": {
         "translation": "腦子",
@@ -33913,6 +33913,19 @@
         ]
       },
       {
+        "multiword": "薯条",
+        "occurrences": [
+          {
+            "theme": "Chip",
+            "reference": "Chinese Simplified"
+          },
+          {
+            "theme": "French Fries",
+            "reference": "Chinese Simplified"
+          }
+        ]
+      },
+      {
         "multiword": "洋芋片",
         "occurrences": [
           {
@@ -33938,9 +33951,9 @@
         "approved_at": "2020-04-09T07:11:00-04:00"
       },
       "zh_cn": {
-        "translation": "芯片",
+        "translation": "薯条",
         "is_approved": true,
-        "approved_at": "2018-02-13T06:15:42-05:00"
+        "approved_at": "2026-10-19T13:10:17-04:00"
       },
       "zh_tw": {
         "translation": "洋芋片",
@@ -46102,8 +46115,8 @@
       },
       "cs": {
         "translation": "Výletní loď",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:58:31-05:00"
       },
       "da": {
         "translation": "Cruise Ship",
@@ -50335,8 +50348,8 @@
       },
       "cs": {
         "translation": "Diplom",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:58:25-05:00"
       },
       "da": {
         "translation": "Diplom",
@@ -51706,7 +51719,7 @@
         "approved_at": "2026-06-03T09:15:49-04:00"
       },
       "ko": {
-        "translation": "독",
+        "translation": "부두",
         "is_approved": false,
         "approved_at": null
       },
@@ -53399,8 +53412,8 @@
       },
       "cs": {
         "translation": "Klika u dveří",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:58:41-05:00"
       },
       "da": {
         "translation": "Dørhåndtag",
@@ -63316,7 +63329,7 @@
         "approved_at": "2018-02-13T02:33:49-05:00"
       },
       "zh_tw": {
-        "translation": "火焰彈",
+        "translation": "火球",
         "is_approved": true,
         "approved_at": "2019-05-30T06:12:44-04:00"
       },
@@ -63602,9 +63615,9 @@
         "approved_at": "2018-03-29T10:24:50-04:00"
       },
       "zh_tw": {
-        "translation": "火爐雪原",
-        "is_approved": true,
-        "approved_at": "2024-03-12T20:58:15-04:00"
+        "translation": "壁爐",
+        "is_approved": false,
+        "approved_at": null
       },
       "cs": {
         "translation": "Krb",
@@ -67134,7 +67147,7 @@
         "approved_at": "2026-06-03T09:15:57-04:00"
       },
       "ko": {
-        "translation": "축구 헬멧",
+        "translation": "미식축구 헬멧",
         "is_approved": false,
         "approved_at": null
       },
@@ -68934,6 +68947,19 @@
           {
             "theme": "Potato Chips",
             "reference": "Portuguese"
+          }
+        ]
+      },
+      {
+        "multiword": "薯条",
+        "occurrences": [
+          {
+            "theme": "Chip",
+            "reference": "Chinese Simplified"
+          },
+          {
+            "theme": "French Fries",
+            "reference": "Chinese Simplified"
           }
         ]
       }
@@ -79813,6 +79839,19 @@
             "reference": "Portuguese"
           }
         ]
+      },
+      {
+        "multiword": "жвачка",
+        "occurrences": [
+          {
+            "theme": "Gum",
+            "reference": "Russian"
+          },
+          {
+            "theme": "Gumball",
+            "reference": "Russian"
+          }
+        ]
       }
     ],
     "translations": {
@@ -79976,13 +80015,26 @@
             "reference": "Portuguese"
           }
         ]
+      },
+      {
+        "multiword": "жвачка",
+        "occurrences": [
+          {
+            "theme": "Gum",
+            "reference": "Russian"
+          },
+          {
+            "theme": "Gumball",
+            "reference": "Russian"
+          }
+        ]
       }
     ],
     "translations": {
       "ru": {
         "translation": "Жвачка",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-09-21T04:18:32-04:00"
       },
       "zh_cn": {
         "translation": "口香糖球",
@@ -82514,13 +82566,13 @@
   {
     "id": 214483,
     "theme": "Hanggliding",
-    "shortcut": "planare",
+    "shortcut": "rogalo",
     "multiwords": [],
     "translations": {
       "ru": {
         "translation": "Дельтапланеризм",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-09-21T04:18:41-04:00"
       },
       "zh_cn": {
         "translation": "滑翔翼",
@@ -82534,8 +82586,8 @@
       },
       "cs": {
         "translation": "Rogalo",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:58:56-05:00"
       },
       "da": {
         "translation": "Hanggliding",
@@ -82657,8 +82709,8 @@
       },
       "cs": {
         "translation": "Šťastný",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:53:58-05:00"
       },
       "da": {
         "translation": "Happy",
@@ -93012,9 +93064,9 @@
         "approved_at": "2019-08-28T09:41:38-04:00"
       },
       "ja": {
-        "translation": "アイアン",
+        "translation": "鉄",
         "is_approved": true,
-        "approved_at": "2026-06-18T21:06:07-04:00"
+        "approved_at": "2026-10-18T07:17:21-04:00"
       },
       "ko": {
         "translation": "철",
@@ -108890,9 +108942,9 @@
         "approved_at": "2018-11-30T13:21:07-05:00"
       },
       "zh_cn": {
-        "translation": "魔法",
+        "translation": "魔术",
         "is_approved": true,
-        "approved_at": "2018-02-28T05:34:22-05:00"
+        "approved_at": "2026-10-19T12:41:43-04:00"
       },
       "zh_tw": {
         "translation": "魔法",
@@ -109150,9 +109202,9 @@
         "approved_at": "2023-08-14T16:53:09-04:00"
       },
       "zh_cn": {
-        "translation": "魔法帽",
+        "translation": "魔术帽",
         "is_approved": true,
-        "approved_at": "2026-03-22T10:18:00-04:00"
+        "approved_at": "2026-10-19T12:43:01-04:00"
       },
       "zh_tw": {
         "translation": "魔術帽",
@@ -109782,9 +109834,9 @@
         "approved_at": "2020-08-20T05:50:54-04:00"
       },
       "uk": {
-        "translation": "Магмовий куб",
+        "translation": "Магмокуб",
         "is_approved": true,
-        "approved_at": "2025-01-01T09:47:13-05:00"
+        "approved_at": "2026-10-15T14:43:20-04:00"
       }
     }
   },
@@ -117992,8 +118044,8 @@
       },
       "cs": {
         "translation": "Motorka",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T09:59:56-05:00"
       },
       "da": {
         "translation": "Motorcykel",
@@ -123251,9 +123303,9 @@
         "approved_at": "2018-03-11T06:40:35-04:00"
       },
       "ja": {
-        "translation": "くるみ割り器",
-        "is_approved": false,
-        "approved_at": null
+        "translation": "くるみ割り人形",
+        "is_approved": true,
+        "approved_at": "2026-11-24T18:57:27-05:00"
       },
       "ko": {
         "translation": "호두까기 인형",
@@ -123472,8 +123524,8 @@
       },
       "cs": {
         "translation": "Oáza",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:00:06-05:00"
       },
       "da": {
         "translation": "Oase",
@@ -132325,8 +132377,8 @@
       },
       "cs": {
         "translation": "Obchod se zvířaty",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:00:12-05:00"
       },
       "da": {
         "translation": "Dyrehandel",
@@ -134100,8 +134152,8 @@
       },
       "cs": {
         "translation": "Rám obrazu",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:00:20-05:00"
       },
       "da": {
         "translation": "Billedramme",
@@ -141781,9 +141833,9 @@
         "approved_at": "2022-12-04T15:10:15-05:00"
       },
       "uk": {
-        "translation": "Картопляні чіпси",
+        "translation": "Картопляні чипси",
         "is_approved": true,
-        "approved_at": "2023-08-21T17:51:37-04:00"
+        "approved_at": "2026-11-28T15:14:09-05:00"
       }
     }
   },
@@ -142550,9 +142602,9 @@
         "approved_at": "2018-02-14T06:24:48-05:00"
       },
       "zh_tw": {
-        "translation": "椒鹽卷餅",
+        "translation": "椒鹽捲餅",
         "is_approved": true,
-        "approved_at": "2020-08-16T02:18:14-04:00"
+        "approved_at": "2026-09-20T11:16:09-04:00"
       },
       "cs": {
         "translation": "Preclík",
@@ -148266,8 +148318,8 @@
       },
       "cs": {
         "translation": "Ramen",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:00:37-05:00"
       },
       "da": {
         "translation": "Nudler",
@@ -149219,8 +149271,8 @@
       },
       "cs": {
         "translation": "Panda červená",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:00:46-05:00"
       },
       "da": {
         "translation": "Rød Panda",
@@ -155932,6 +155984,19 @@
             "reference": "Dutch"
           }
         ]
+      },
+      {
+        "multiword": "trezor",
+        "occurrences": [
+          {
+            "theme": "Safe",
+            "reference": "Czech"
+          },
+          {
+            "theme": "Vault",
+            "reference": "Czech"
+          }
+        ]
       }
     ],
     "translations": {
@@ -155952,8 +156017,8 @@
       },
       "cs": {
         "translation": "Trezor",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:00:54-05:00"
       },
       "da": {
         "translation": "Sikret",
@@ -168636,7 +168701,7 @@
       "ru": {
         "translation": "Скейтбординг",
         "is_approved": true,
-        "approved_at": "2017-06-24T13:44:57-04:00"
+        "approved_at": "2026-12-02T02:45:31-05:00"
       },
       "zh_cn": {
         "translation": "滑板",
@@ -173383,7 +173448,7 @@
       "ru": {
         "translation": "Сноубординг",
         "is_approved": true,
-        "approved_at": "2017-07-17T05:13:20-04:00"
+        "approved_at": "2026-12-02T02:45:22-05:00"
       },
       "zh_cn": {
         "translation": "单板滑雪",
@@ -177536,7 +177601,7 @@
         "approved_at": "2018-02-14T06:13:03-05:00"
       },
       "zh_tw": {
-        "translation": "Spleef",
+        "translation": "掘一死戰",
         "is_approved": true,
         "approved_at": "2020-08-16T02:35:18-04:00"
       },
@@ -181060,7 +181125,7 @@
         "approved_at": "2022-05-13T05:01:28-04:00"
       },
       "zh_cn": {
-        "translation": "立体声",
+        "translation": "立体音效",
         "is_approved": false,
         "approved_at": null
       },
@@ -181816,7 +181881,7 @@
   {
     "id": 215601,
     "theme": "Storage",
-    "shortcut": "lager",
+    "shortcut": "sklad",
     "multiwords": [
       {
         "multiword": "magazyn",
@@ -181863,8 +181928,8 @@
       },
       "cs": {
         "translation": "Sklad",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:01:12-05:00"
       },
       "da": {
         "translation": "Lager",
@@ -183785,8 +183850,8 @@
       },
       "cs": {
         "translation": "Pevnost",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:01:16-05:00"
       },
       "da": {
         "translation": "Fæstning",
@@ -195439,8 +195504,8 @@
       },
       "cs": {
         "translation": "Titanik",
-        "is_approved": false,
-        "approved_at": null
+        "is_approved": true,
+        "approved_at": "2026-11-06T10:01:29-05:00"
       },
       "da": {
         "translation": "Titanic",
@@ -202522,7 +202587,7 @@
         "approved_at": "2024-10-04T06:57:17-04:00"
       },
       "zh_cn": {
-        "translation": "花式进球",
+        "translation": "花式射击",
         "is_approved": false,
         "approved_at": null
       },
@@ -207362,6 +207427,19 @@
           {
             "theme": "Vault",
             "reference": "Dutch"
+          }
+        ]
+      },
+      {
+        "multiword": "trezor",
+        "occurrences": [
+          {
+            "theme": "Safe",
+            "reference": "Czech"
+          },
+          {
+            "theme": "Vault",
+            "reference": "Czech"
           }
         ]
       },
